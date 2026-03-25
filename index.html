@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GaLaBau Weirauch — Garten- & Landschaftsbau in Baesweiler seit 1968</title>
+<meta name="description" content="Meisterbetrieb für Garten- und Landschaftsbau in Baesweiler. Familienbetrieb seit 1968 — Gartengestaltung, Außenanlagen, Poolbau & Pflege. 5.0 Sterne bei Google.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="GaLaBau Weirauch — Garten- & Landschaftsbau seit 1968">
+<meta property="og:description" content="Meisterbetrieb für Garten- und Landschaftsbau in Baesweiler. Gartengestaltung, Außenanlagen, Poolbau & Pflege.">
+<meta property="og:image" content="https://www.galabau-weirauch.de/filemanager/img/logo-weirauch.svg">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="https://www.galabau-weirauch.de/filemanager/img/logo-weirauch.svg">
+<link rel="apple-touch-icon" href="https://www.galabau-weirauch.de/filemanager/img/logo-weirauch.svg">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;500;600;700&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<style>
+/* === RESET & BASE === */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+:root {
+    --bg: #F5F2EC;
+    --bg-warm: #EDE9E0;
+    --surface: #FFFFFF;
+    --surface-alt: #F9F7F3;
+    --primary: #3A6B35;
+    --primary-dark: #2A5025;
+    --primary-light: rgba(58,107,53,.08);
+    --primary-glow: rgba(58,107,53,.12);
+    --accent: #B8860B;
+    --accent-soft: rgba(184,134,11,.08);
+    --text: #1E1E1E;
+    --text-muted: #5A6358;
+    --text-dim: #8A9188;
+    --border: rgba(58,107,53,.08);
+    --border-strong: rgba(58,107,53,.15);
+    --radius: 14px;
+    --radius-lg: 20px;
+    --radius-pill: 100px;
+    --max-w: 1120px;
+    --font-h: 'Bitter', serif;
+    --font-b: 'Work Sans', sans-serif;
+    --shadow: 0 2px 20px rgba(0,0,0,.04);
+    --shadow-lg: 0 8px 40px rgba(0,0,0,.06);
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 80px; font-size: 16px; }
+body { font-family: var(--font-b); font-weight: 300; color: var(--text); background: var(--bg); line-height: 1.7; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--primary); text-decoration: none; transition: color .3s; }
+a:hover { color: var(--primary-dark); }
+
+/* === HEADLINE SAFETY === */
+h1,h2,h3,h4,h5,h6,.hero-title,.section-title,[class*="title"],[class*="heading"] {
+    word-spacing: normal !important; white-space: normal; overflow-wrap: break-word; text-rendering: optimizeLegibility;
+}
+h1 span,h2 span,h3 span,.hero-title span,.section-title span { display: inline; word-spacing: normal; }
+.word-reveal span { display: inline-block; margin-right: 0.25em; }
+.word-reveal span:last-child { margin-right: 0; }
+
+/* === TYPOGRAPHY === */
+h1,h2,h3,h4 { font-family: var(--font-h); color: var(--text); letter-spacing: -0.01em; }
+h1 { font-size: clamp(32px, 5vw, 54px); font-weight: 700; line-height: 1.12; }
+h2 { font-size: clamp(26px, 3.8vw, 40px); font-weight: 700; line-height: 1.15; }
+h3 { font-size: clamp(20px, 2.5vw, 26px); font-weight: 600; line-height: 1.3; }
+h4 { font-size: 18px; font-weight: 600; }
+p { font-size: 15.5px; line-height: 1.75; color: var(--text-muted); }
+.label { font-family: var(--font-b); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.16em; color: var(--primary); }
+.accent-text { color: var(--accent); }
+
+/* === SCROLL PROGRESS === */
+.scroll-progress { position: fixed; top: 0; left: 0; height: 3px; background: linear-gradient(90deg, var(--primary), var(--accent)); width: 0%; z-index: 9999; transition: width .1s; }
+
+/* === NAVIGATION === */
+.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; padding: 16px 24px; transition: all .4s; }
+.nav.scrolled { background: rgba(245,242,236,.95); backdrop-filter: blur(16px); box-shadow: 0 1px 20px rgba(0,0,0,.06); padding: 10px 24px; }
+.nav-inner { max-width: var(--max-w); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; }
+.nav-logo { display: flex; align-items: center; gap: 12px; }
+.nav-logo img { height: 42px; width: auto; object-fit: contain; }
+.nav-logo span { font-family: var(--font-h); font-weight: 700; font-size: 14px; color: var(--text); display: none; }
+.nav-links { display: flex; gap: 32px; align-items: center; }
+.nav-links a { font-size: 14px; font-weight: 500; color: var(--text-muted); transition: color .3s; position: relative; }
+.nav-links a::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: var(--primary); transition: width .3s; }
+.nav-links a:hover { color: var(--primary); }
+.nav-links a:hover::after { width: 100%; }
+.nav-cta { background: var(--primary); color: #fff !important; padding: 10px 24px; border-radius: var(--radius-pill); font-weight: 500; font-size: 13px; }
+.nav-cta:hover { background: var(--primary-dark); color: #fff !important; }
+.nav-cta::after { display: none !important; }
+.mobile-toggle { display: none; background: none; border: none; cursor: pointer; padding: 8px; }
+.mobile-toggle span { display: block; width: 24px; height: 2px; background: var(--text); margin: 5px 0; transition: .3s; border-radius: 2px; }
+
+/* === HERO === */
+.hero { min-height: 100vh; display: flex; align-items: center; padding: 120px 24px 80px; position: relative; overflow: hidden; }
+.hero::before { content: ''; position: absolute; top: -200px; right: -200px; width: 600px; height: 600px; background: radial-gradient(circle, var(--primary-light) 0%, transparent 70%); border-radius: 50%; pointer-events: none; }
+.hero::after { content: ''; position: absolute; bottom: -100px; left: -100px; width: 400px; height: 400px; background: radial-gradient(circle, var(--accent-soft) 0%, transparent 70%); border-radius: 50%; pointer-events: none; }
+.hero-inner { max-width: var(--max-w); margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; width: 100%; }
+.hero-content { position: relative; z-index: 2; }
+.hero-badge { display: inline-flex; align-items: center; gap: 8px; background: var(--primary-light); border: 1px solid var(--border-strong); padding: 8px 16px; border-radius: var(--radius-pill); margin-bottom: 28px; }
+.hero-badge span { font-size: 12px; font-weight: 600; color: var(--primary); letter-spacing: 0.05em; }
+.hero-title { margin-bottom: 24px; }
+.hero-title .accent { color: var(--primary); }
+.hero-sub { font-size: 17px; line-height: 1.7; color: var(--text-muted); margin-bottom: 36px; max-width: 480px; }
+.hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 30px; border-radius: var(--radius-pill); font-family: var(--font-b); font-weight: 500; font-size: 14.5px; cursor: pointer; border: none; transition: all .3s; }
+.btn-primary { background: var(--primary); color: #fff; box-shadow: 0 4px 16px rgba(58,107,53,.2); }
+.btn-primary:hover { background: var(--primary-dark); color: #fff; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(58,107,53,.25); }
+.btn-secondary { background: transparent; color: var(--text); border: 1.5px solid var(--border-strong); }
+.btn-secondary:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-light); }
+.hero-visual { position: relative; z-index: 2; }
+.hero-img-wrap { position: relative; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg); aspect-ratio: 4/5; }
+.hero-img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+.hero-float-card { position: absolute; bottom: -20px; left: -30px; background: var(--surface); padding: 16px 22px; border-radius: var(--radius); box-shadow: var(--shadow-lg); display: flex; align-items: center; gap: 14px; z-index: 3; }
+.hero-float-card .stars { color: var(--accent); font-size: 14px; letter-spacing: 2px; }
+.hero-float-card .rating-text { font-size: 13px; font-weight: 500; color: var(--text); }
+.hero-float-card .rating-sub { font-size: 11px; color: var(--text-dim); }
+.hero-trust { display: flex; gap: 28px; margin-top: 36px; }
+.hero-trust-item { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-muted); font-weight: 400; }
+.hero-trust-item i { color: var(--primary); width: 18px; height: 18px; }
+
+/* === SECTIONS === */
+.section { padding: 100px 24px; }
+.section-narrow { max-width: var(--max-w); margin: 0 auto; }
+.section-header { text-align: center; max-width: 640px; margin: 0 auto 60px; }
+.section-header .label { margin-bottom: 14px; display: block; }
+.section-header p { margin-top: 16px; }
+
+/* === TRUST BAR === */
+.trust-bar { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 28px 24px; }
+.trust-bar-inner { max-width: var(--max-w); margin: 0 auto; display: flex; justify-content: center; gap: 48px; flex-wrap: wrap; }
+.trust-item { display: flex; align-items: center; gap: 12px; }
+.trust-icon { width: 42px; height: 42px; border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.trust-icon.green { background: var(--primary-light); color: var(--primary); }
+.trust-icon.gold { background: var(--accent-soft); color: var(--accent); }
+.trust-item .trust-label { font-size: 14px; font-weight: 600; color: var(--text); line-height: 1.3; }
+.trust-item .trust-sub { font-size: 12px; color: var(--text-dim); }
+
+/* === ATMOSPHERE BAND === */
+.atmosphere { background: var(--primary); padding: 60px 24px; text-align: center; position: relative; overflow: hidden; }
+.atmosphere::before { content: ''; position: absolute; inset: 0; background: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.04'/%3E%3C/svg%3E"); opacity: .5; }
+.atmosphere blockquote { font-family: var(--font-h); font-size: clamp(20px, 3vw, 30px); color: #fff; font-weight: 400; line-height: 1.5; max-width: 720px; margin: 0 auto; position: relative; font-style: italic; }
+.atmosphere blockquote span { color: rgba(255,255,255,.5); }
+
+/* === PROBLEM === */
+.problem-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+.problem-list { list-style: none; display: flex; flex-direction: column; gap: 20px; }
+.problem-list li { display: flex; gap: 14px; align-items: flex-start; }
+.problem-list .p-icon { width: 36px; height: 36px; border-radius: 8px; background: rgba(239,68,68,.08); color: #EF4444; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px; }
+.problem-list .p-text { font-size: 15px; color: var(--text-muted); line-height: 1.6; }
+.problem-list .p-text strong { color: var(--text); font-weight: 500; }
+.problem-img { border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 4/3; box-shadow: var(--shadow-lg); }
+.problem-img img { width: 100%; height: 100%; object-fit: cover; }
+
+/* === SERVICES / SIGNATURE FEATURE === */
+.services-section { background: var(--surface); }
+.service-tabs { display: flex; justify-content: center; gap: 12px; margin-bottom: 48px; flex-wrap: wrap; }
+.service-tab { padding: 12px 28px; border-radius: var(--radius-pill); border: 1.5px solid var(--border-strong); font-family: var(--font-b); font-weight: 500; font-size: 14px; cursor: pointer; background: transparent; color: var(--text-muted); transition: all .3s; display: flex; align-items: center; gap: 8px; }
+.service-tab:hover { border-color: var(--primary); color: var(--primary); }
+.service-tab.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+.service-tab i { width: 18px; height: 18px; }
+.service-panel { display: none; }
+.service-panel.active { display: block; animation: fadeUp .5s ease; }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+.service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.service-card { background: var(--surface-alt); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; transition: all .4s; position: relative; overflow: hidden; }
+.service-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: var(--primary-glow); }
+.service-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, transparent, var(--primary), transparent); opacity: 0; transition: opacity .3s; }
+.service-card:hover::before { opacity: 1; }
+.service-card .s-icon { width: 48px; height: 48px; border-radius: 12px; background: var(--primary-light); color: var(--primary); display: flex; align-items: center; justify-content: center; margin-bottom: 18px; }
+.service-card h4 { margin-bottom: 10px; }
+.service-card p { font-size: 14px; line-height: 1.65; }
+.service-cta { text-align: center; margin-top: 40px; }
+
+/* === COUNTERS === */
+.counters { background: var(--bg-warm); }
+.counter-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+.counter-item { text-align: center; padding: 32px 16px; }
+.counter-num { font-family: var(--font-h); font-size: clamp(36px, 5vw, 52px); font-weight: 700; color: var(--primary); line-height: 1; margin-bottom: 8px; }
+.counter-num .unit { font-size: 0.5em; color: var(--accent); }
+.counter-label { font-size: 14px; color: var(--text-muted); font-weight: 400; }
+
+/* === PROJECTS === */
+.project-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.project-card { border-radius: var(--radius); overflow: hidden; position: relative; aspect-ratio: 4/3; cursor: pointer; }
+.project-card img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+.project-card:hover img { transform: scale(1.06); }
+.project-card .project-overlay { position: absolute; bottom: 0; left: 0; right: 0; padding: 24px; background: linear-gradient(to top, rgba(0,0,0,.7), transparent); color: #fff; transform: translateY(8px); opacity: 0; transition: all .4s; }
+.project-card:hover .project-overlay { transform: translateY(0); opacity: 1; }
+.project-overlay h4 { font-size: 16px; font-weight: 600; color: #fff; margin-bottom: 4px; }
+.project-overlay span { font-size: 12px; opacity: .8; }
+
+/* === REVIEWS === */
+.reviews-section { background: var(--surface); }
+.review-big { max-width: 700px; margin: 0 auto; text-align: center; position: relative; }
+.review-quote { font-family: var(--font-h); font-size: clamp(18px, 2.5vw, 24px); font-weight: 400; line-height: 1.6; color: var(--text); font-style: italic; margin-bottom: 24px; position: relative; }
+.review-quote::before { content: '"'; font-size: 80px; font-family: var(--font-h); color: var(--primary-light); position: absolute; top: -40px; left: 50%; transform: translateX(-50%); line-height: 1; pointer-events: none; }
+.review-author { font-size: 14px; font-weight: 500; color: var(--text); }
+.review-source { font-size: 12px; color: var(--text-dim); margin-top: 4px; }
+.review-stars { color: var(--accent); font-size: 18px; letter-spacing: 3px; margin-bottom: 20px; }
+.review-nav { display: flex; justify-content: center; gap: 10px; margin-top: 32px; }
+.review-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--border-strong); border: none; cursor: pointer; transition: all .3s; padding: 0; }
+.review-dot.active { background: var(--primary); width: 28px; border-radius: 5px; }
+
+/* === PROCESS === */
+.process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; position: relative; }
+.process-grid::before { content: ''; position: absolute; top: 35px; left: 12.5%; right: 12.5%; height: 2px; background: linear-gradient(90deg, var(--primary-light), var(--primary), var(--primary), var(--primary-light)); z-index: 0; }
+.process-step { text-align: center; position: relative; z-index: 1; }
+.process-num { width: 70px; height: 70px; border-radius: 50%; background: var(--surface); border: 2px solid var(--primary); color: var(--primary); font-family: var(--font-h); font-size: 24px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; }
+.process-step h4 { margin-bottom: 8px; font-size: 16px; }
+.process-step p { font-size: 13.5px; line-height: 1.6; }
+
+/* === EQUIPMENT === */
+.equip-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.equip-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.equip-item { display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: var(--surface-alt); border-radius: 8px; font-size: 13.5px; color: var(--text-muted); }
+.equip-item i { color: var(--primary); width: 16px; height: 16px; flex-shrink: 0; }
+
+/* === CONTACT === */
+.contact-section { background: var(--primary-dark); color: #fff; position: relative; overflow: hidden; }
+.contact-section::before { content: ''; position: absolute; top: -150px; right: -150px; width: 500px; height: 500px; border-radius: 50%; background: rgba(255,255,255,.03); pointer-events: none; }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+.contact-info .label { color: rgba(255,255,255,.5); }
+.contact-info h2 { color: #fff; margin-bottom: 20px; }
+.contact-info p { color: rgba(255,255,255,.7); margin-bottom: 32px; }
+.contact-detail { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+.contact-detail .cd-icon { width: 42px; height: 42px; border-radius: 10px; background: rgba(255,255,255,.08); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.contact-detail .cd-icon i { color: rgba(255,255,255,.7); width: 18px; height: 18px; }
+.contact-detail .cd-text { font-size: 14px; color: rgba(255,255,255,.8); }
+.contact-detail .cd-text strong { color: #fff; font-weight: 500; display: block; font-size: 15px; }
+.contact-form { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.08); border-radius: var(--radius-lg); padding: 36px; backdrop-filter: blur(8px); }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+.form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+.form-group label { font-size: 12px; font-weight: 500; color: rgba(255,255,255,.5); text-transform: uppercase; letter-spacing: 0.08em; }
+.form-group input, .form-group select, .form-group textarea { padding: 12px 16px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: 10px; color: #fff; font-family: var(--font-b); font-size: 15px; transition: border-color .3s; outline: none; }
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: rgba(255,255,255,.3); }
+.form-group textarea { resize: vertical; min-height: 100px; }
+.form-group select option { background: var(--primary-dark); color: #fff; }
+.form-submit { width: 100%; padding: 16px; background: #fff; color: var(--primary-dark); border: none; border-radius: var(--radius-pill); font-family: var(--font-b); font-weight: 600; font-size: 15px; cursor: pointer; transition: all .3s; margin-top: 8px; }
+.form-submit:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,.2); }
+.contact-trust { display: flex; gap: 24px; margin-top: 28px; flex-wrap: wrap; }
+.ct-item { display: flex; align-items: center; gap: 8px; font-size: 13px; color: rgba(255,255,255,.6); }
+.ct-item i { color: rgba(255,255,255,.4); width: 16px; height: 16px; }
+.form-success { display: none; text-align: center; padding: 40px 20px; }
+.form-success.show { display: block; }
+.form-success h3 { color: #fff; margin-bottom: 12px; }
+.form-success p { color: rgba(255,255,255,.7); }
+
+/* === FOOTER === */
+.footer { background: #1A2E18; padding: 48px 24px 24px; }
+.footer-inner { max-width: var(--max-w); margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
+.footer-logo { display: flex; align-items: center; gap: 12px; }
+.footer-logo img { height: 50px; width: auto; object-fit: contain; opacity: .9; }
+.footer-links { display: flex; gap: 20px; }
+.footer-links a { font-size: 13px; color: rgba(255,255,255,.4); transition: color .3s; }
+.footer-links a:hover { color: rgba(255,255,255,.7); }
+.footer-copy { width: 100%; text-align: center; margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.06); }
+.footer-copy p { font-size: 12px; color: rgba(255,255,255,.25); }
+.footer-badges { display: flex; gap: 16px; align-items: center; }
+.footer-badges img { height: 36px; width: auto; opacity: .5; transition: opacity .3s; }
+.footer-badges img:hover { opacity: .8; }
+
+/* === LEGAL MODALS === */
+.modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,.5); z-index: 10000; display: none; align-items: center; justify-content: center; padding: 24px; backdrop-filter: blur(4px); }
+.modal-overlay.open { display: flex; }
+.modal-box { background: var(--surface); border-radius: var(--radius-lg); max-width: 700px; width: 100%; max-height: 80vh; overflow-y: auto; padding: 40px; position: relative; }
+.modal-box h2 { margin-bottom: 20px; font-size: 24px; }
+.modal-box p, .modal-box li { font-size: 14px; line-height: 1.7; color: var(--text-muted); margin-bottom: 12px; }
+.modal-box h3 { font-size: 18px; margin: 24px 0 12px; }
+.modal-close { position: absolute; top: 16px; right: 16px; background: var(--bg); border: none; width: 36px; height: 36px; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 18px; color: var(--text-muted); }
+
+/* === SCROLL REVEAL === */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-delay-1 { transition-delay: .1s; }
+.reveal-delay-2 { transition-delay: .2s; }
+.reveal-delay-3 { transition-delay: .3s; }
+
+/* === RESPONSIVE === */
+@media (max-width: 900px) {
+    .nav-links { display: none; }
+    .mobile-toggle { display: block; }
+    .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+    .hero { min-height: auto; padding: 110px 20px 60px; }
+    .hero-visual { order: -1; }
+    .hero-img-wrap { aspect-ratio: 16/10; }
+    .hero-float-card { bottom: -16px; left: 10px; }
+    .hero-trust { flex-wrap: wrap; gap: 16px; }
+    .problem-grid { grid-template-columns: 1fr; gap: 40px; }
+    .problem-img { order: -1; }
+    .service-grid { grid-template-columns: 1fr; }
+    .counter-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .project-grid { grid-template-columns: 1fr 1fr; }
+    .process-grid { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+    .process-grid::before { display: none; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .equip-wrap { grid-template-columns: 1fr; }
+    .equip-list { grid-template-columns: 1fr; }
+    .section { padding: 60px 20px; }
+    .trust-bar-inner { gap: 24px; }
+    .form-row { grid-template-columns: 1fr; }
+    .footer-inner { flex-direction: column; text-align: center; }
+    .footer-badges { justify-content: center; }
+}
+
+@media (max-width: 600px) {
+    .hero-title { font-size: 28px; }
+    .trust-bar-inner { flex-direction: column; align-items: center; gap: 16px; }
+    .project-grid { grid-template-columns: 1fr; }
+    .counter-grid { grid-template-columns: 1fr 1fr; }
+    .service-tabs { gap: 8px; }
+    .service-tab { padding: 10px 18px; font-size: 13px; }
+    .hero-ctas { flex-direction: column; }
+    .btn { width: 100%; justify-content: center; }
+}
+
+/* === MOBILE NAV === */
+.mobile-nav { position: fixed; inset: 0; background: var(--surface); z-index: 9998; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; transform: translateX(100%); transition: transform .4s ease; }
+.mobile-nav.open { transform: translateX(0); }
+.mobile-nav a { font-family: var(--font-h); font-size: 22px; font-weight: 600; color: var(--text); }
+.mobile-nav a:hover { color: var(--primary); }
+</style>
+</head>
+<body>
+
+<!-- Scroll Progress -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Navigation -->
+<nav class="nav" id="nav">
+    <div class="nav-inner">
+        <a href="#hero" class="nav-logo">
+            <img src="https://www.galabau-weirauch.de/filemanager/img/logo-weirauch.svg" alt="GaLaBau Weirauch Logo">
+        </a>
+        <div class="nav-links">
+            <a href="#leistungen">Leistungen</a>
+            <a href="#projekte">Projekte</a>
+            <a href="#ueber-uns">Über uns</a>
+            <a href="#ablauf">Ablauf</a>
+            <a href="#kontakt" class="nav-cta">Beratung anfragen</a>
+        </div>
+        <button class="mobile-toggle" onclick="toggleMobileNav()" aria-label="Menü öffnen">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+    <a href="#leistungen" onclick="toggleMobileNav()">Leistungen</a>
+    <a href="#projekte" onclick="toggleMobileNav()">Projekte</a>
+    <a href="#ueber-uns" onclick="toggleMobileNav()">Über uns</a>
+    <a href="#ablauf" onclick="toggleMobileNav()">Ablauf</a>
+    <a href="#kontakt" class="btn btn-primary" onclick="toggleMobileNav()">Beratung anfragen</a>
+</div>
+
+<!-- ======= HERO ======= -->
+<section class="hero" id="hero">
+    <div class="hero-inner">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i data-lucide="award" style="width:14px;height:14px;color:var(--primary)"></i>
+                <span>Meisterbetrieb seit 1968</span>
+            </div>
+            <h1 class="hero-title word-reveal">
+                <span>Dein</span> <span>Grundstück</span> <span>hat</span> <span class="accent">mehr</span> <span class="accent">verdient</span> <span>als</span> <span>Standard.</span>
+            </h1>
+            <p class="hero-sub">Garten- und Landschaftsbau aus Baesweiler. Seit über 55 Jahren verwandeln wir Außenflächen in Lebensräume — vom ersten Entwurf bis zur letzten Pflanze.</p>
+            <div class="hero-ctas">
+                <a href="#kontakt" class="btn btn-primary"><i data-lucide="message-circle" style="width:16px;height:16px"></i> Projekt besprechen</a>
+                <a href="#projekte" class="btn btn-secondary"><i data-lucide="images" style="width:16px;height:16px"></i> Projekte ansehen</a>
+            </div>
+            <div class="hero-trust">
+                <div class="hero-trust-item"><i data-lucide="shield-check"></i> Fachbetrieb im Verband</div>
+                <div class="hero-trust-item"><i data-lucide="star"></i> 5.0 bei Google</div>
+                <div class="hero-trust-item"><i data-lucide="users"></i> 2. Generation</div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-img-wrap">
+                <img src="https://www.galabau-weirauch.de/rw_common/plugins/stacks/cmsgo/data/img/page15_vyxjp_poolbau-02.jpg" alt="Poolbau und Gartengestaltung von GaLaBau Weirauch" loading="eager">
+            </div>
+            <div class="hero-float-card">
+                <div>
+                    <div class="stars">★★★★★</div>
+                    <div class="rating-text">5.0 von 5 Sternen</div>
+                    <div class="rating-sub">Google Bewertungen</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ======= TRUST BAR ======= -->
+<div class="trust-bar">
+    <div class="trust-bar-inner">
+        <div class="trust-item">
+            <div class="trust-icon green"><i data-lucide="tree-deciduous" style="width:20px;height:20px"></i></div>
+            <div><div class="trust-label">Familienbetrieb</div><div class="trust-sub">Gegründet 1968</div></div>
+        </div>
+        <div class="trust-item">
+            <div class="trust-icon gold"><i data-lucide="award" style="width:20px;height:20px"></i></div>
+            <div><div class="trust-label">Meisterbetrieb</div><div class="trust-sub">Geprüfter Fachbetrieb</div></div>
+        </div>
+        <div class="trust-item">
+            <div class="trust-icon green"><i data-lucide="badge-check" style="width:20px;height:20px"></i></div>
+            <div><div class="trust-label">Im Verband seit 1973</div><div class="trust-sub">GaLaBau NRW</div></div>
+        </div>
+        <div class="trust-item">
+            <div class="trust-icon gold"><i data-lucide="star" style="width:20px;height:20px"></i></div>
+            <div><div class="trust-label">5.0 Sterne</div><div class="trust-sub">Google Bewertungen</div></div>
+        </div>
+    </div>
+</div>
+
+<!-- ======= ATMOSPHERE ======= -->
+<div class="atmosphere">
+    <blockquote class="reveal">
+        <span>»</span> Keine Aufgabe zu klein, keine Herausforderung zu groß. Geht nicht, gibt's nicht. <span>«</span>
+    </blockquote>
+</div>
+
+<!-- ======= PROBLEM ======= -->
+<section class="section" id="problem">
+    <div class="section-narrow">
+        <div class="problem-grid">
+            <div class="reveal">
+                <span class="label">Das Problem</span>
+                <h2 style="margin: 14px 0 20px;">Dein Garten könnte mehr. Viel mehr.</h2>
+                <p style="margin-bottom:28px;">Du hast ein Grundstück mit Potenzial — aber irgendetwas stimmt nicht. Die Terrasse ist in die Jahre gekommen. Der Rasen macht was er will. Und der Traum vom eigenen Pool bleibt ein Traum.</p>
+                <ul class="problem-list">
+                    <li><div class="p-icon"><i data-lucide="x" style="width:16px;height:16px"></i></div><div class="p-text"><strong>Unansehnliche Außenanlagen</strong> drücken den Wert deines Grundstücks — und deine Stimmung, wenn du nach Hause kommst.</div></li>
+                    <li><div class="p-icon"><i data-lucide="x" style="width:16px;height:16px"></i></div><div class="p-text"><strong>Eigenversuche scheitern</strong> an fehlendem Know-how, falschen Materialien und dem Wetter.</div></li>
+                    <li><div class="p-icon"><i data-lucide="x" style="width:16px;height:16px"></i></div><div class="p-text"><strong>Der falsche Anbieter</strong> kostet doppelt: einmal für die Arbeit — und einmal für die Korrektur.</div></li>
+                </ul>
+            </div>
+            <div class="problem-img reveal reveal-delay-2">
+                <img src="https://www.galabau-weirauch.de/garten/gartenbau/index_files/image_stack_img-4422.jpg" alt="Professionelle Gartengestaltung Weirauch" loading="lazy">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ======= SERVICES — SIGNATURE FEATURE ======= -->
+<section class="section services-section" id="leistungen">
+    <div class="section-narrow">
+        <div class="section-header reveal">
+            <span class="label">Was wir für dich tun</span>
+            <h2>Alles rund um dein Grundstück. Aus einer Hand.</h2>
+            <p>Wähl den Bereich der dich interessiert. Wir machen den Rest.</p>
+        </div>
+
+        <div class="service-tabs reveal">
+            <button class="service-tab active" onclick="switchTab('garten', this)"><i data-lucide="trees"></i> Garten</button>
+            <button class="service-tab" onclick="switchTab('haus', this)"><i data-lucide="home"></i> Haus & Außen</button>
+            <button class="service-tab" onclick="switchTab('wasser', this)"><i data-lucide="droplets"></i> Wasser</button>
+        </div>
+
+        <!-- GARTEN -->
+        <div class="service-panel active" id="panel-garten">
+            <div class="service-grid">
+                <div class="service-card reveal"><div class="s-icon"><i data-lucide="palette" style="width:22px;height:22px"></i></div><h4>Gartendesign</h4><p>Individuelle Konzepte für Neugestaltung und Umgestaltung — passend zu deinem Grundstück, deinem Stil und deinem Budget.</p></div>
+                <div class="service-card reveal reveal-delay-1"><div class="s-icon"><i data-lucide="sprout" style="width:22px;height:22px"></i></div><h4>Pflanzungen</h4><p>Fachmännische Auswahl und Pflanzung von Blumen, Sträuchern und Bäumen. Aus unserer Baumschul-Tradition seit 1968.</p></div>
+                <div class="service-card reveal reveal-delay-2"><div class="s-icon"><i data-lucide="leaf" style="width:22px;height:22px"></i></div><h4>Rasen</h4><p>Klassische Rasenflächen, Rollrasenverlegung oder Rasenrenovierung. Sattgrün, dicht und belastbar.</p></div>
+                <div class="service-card reveal"><div class="s-icon"><i data-lucide="scissors" style="width:22px;height:22px"></i></div><h4>Gartenpflege</h4><p>Ganzjährige Pflege deines Gartens: Schnitt, Düngung, Unkraut, Laub. Wir halten alles in Schuss.</p></div>
+                <div class="service-card reveal reveal-delay-1"><div class="s-icon"><i data-lucide="axe" style="width:22px;height:22px"></i></div><h4>Baumfällung</h4><p>Professionelle Fällung, Rodung und Beschnitt. Auch schwierige Bäume in beengten Verhältnissen.</p></div>
+                <div class="service-card reveal reveal-delay-2"><div class="s-icon"><i data-lucide="fence" style="width:22px;height:22px"></i></div><h4>Zaunanlagen</h4><p>Sichtschutz, Gabionen, Metallzäune. Privatsphäre und Ästhetik in Kombination.</p></div>
+            </div>
+        </div>
+
+        <!-- HAUS -->
+        <div class="service-panel" id="panel-haus">
+            <div class="service-grid">
+                <div class="service-card"><div class="s-icon"><i data-lucide="layers" style="width:22px;height:22px"></i></div><h4>Pflasterarbeiten</h4><p>Terrassen, Wege und Zufahrten in Beton- und Naturstein. Präzise verlegt, dauerhaft schön.</p></div>
+                <div class="service-card"><div class="s-icon"><i data-lucide="shovel" style="width:22px;height:22px"></i></div><h4>Erdarbeiten</h4><p>Aushub, Bodenaustausch, Geländemodellierung. Mit eigenem Maschinenpark bis 18t LKW.</p></div>
+                <div class="service-card"><div class="s-icon"><i data-lucide="mountain" style="width:22px;height:22px"></i></div><h4>Böschungssicherung</h4><p>Stützmauern, Hangbefestigung und Geländeabfangung. Sicher und optisch ansprechend.</p></div>
+                <div class="service-card"><div class="s-icon"><i data-lucide="hammer" style="width:22px;height:22px"></i></div><h4>Holzarbeiten</h4><p>Terrassen, Pergolen, Carports und Gartenhäuser. Maßgefertigt aus hochwertigen Hölzern.</p></div>
+                <div class="service-card"><div class="s-icon"><i data-lucide="flower-2" style="width:22px;height:22px"></i></div><h4>Dachbegrünung</h4><p>Ökologisch und energetisch sinnvoll. Von der Planung bis zur fertig bepflanzten Dachfläche.</p></div>
+                <div class="service-card"><div class="s-icon"><i data-lucide="brick-wall" style="width:22px;height:22px"></i></div><h4>Mauer- & Stufenanlagen</h4><p>Trockenmauern, Stufenaufgänge und Einfassungen. Naturstein oder Beton — nach deinem Wunsch.</p></div>
+            </div>
+        </div>
+
+        <!-- WASSER -->
+        <div class="service-panel" id="panel-wasser">
+            <div class="service-grid">
+                <div class="service-card"><div class="s-icon"><i data-lucide="waves" style="width:22px;height:22px"></i></div><h4>Schwimmteich & Pool</h4><p>Dein eigener Pool oder naturnaher Schwimmteich. Vom Bau bis zur Technik — alles aus einer Hand.</p></div>
+                <div class="service-card"><div class="s-icon"><i data-lucide="pipette" style="width:22px;height:22px"></i></div><h4>Brunnen</h4><p>Eigener Brunnen für Gartenbewässerung. Ressourcenschonend und kostensparend.</p></div>
+                <div class="service-card"><div class="s-icon"><i data-lucide="droplet" style="width:22px;height:22px"></i></div><h4>Teichbau</h4><p>Zierteiche, Biotope und Wasserspiele. Vom meditativen Plätschern bis zum Wasserfall.</p></div>
+                <div class="service-card"><div class="s-icon"><i data-lucide="cloud-rain" style="width:22px;height:22px"></i></div><h4>Zisternen</h4><p>Regenwassernutzung für den Garten. Nachhaltiger Umgang mit der wichtigsten Ressource.</p></div>
+                <div class="service-card"><div class="s-icon"><i data-lucide="gauge" style="width:22px;height:22px"></i></div><h4>Bewässerungssysteme</h4><p>Automatische Bewässerung für deinen Garten. Intelligent gesteuert, wassersparend.</p></div>
+                <div class="service-card"><div class="s-icon"><i data-lucide="sparkles" style="width:22px;height:22px"></i></div><h4>Wasserhighlights</h4><p>Kreative Wasserelemente für Terrasse und Garten. Vom Sprudelstein bis zum Wasserfall.</p></div>
+            </div>
+        </div>
+
+        <div class="service-cta reveal">
+            <a href="#kontakt" class="btn btn-primary"><i data-lucide="message-circle" style="width:16px;height:16px"></i> Projekt unverbindlich besprechen</a>
+        </div>
+    </div>
+</section>
+
+<!-- ======= COUNTERS ======= -->
+<section class="section counters">
+    <div class="section-narrow">
+        <div class="counter-grid">
+            <div class="counter-item reveal">
+                <div class="counter-num"><span class="counter" data-target="55">0</span><span class="unit">+</span></div>
+                <div class="counter-label">Jahre Erfahrung</div>
+            </div>
+            <div class="counter-item reveal reveal-delay-1">
+                <div class="counter-num"><span class="counter" data-target="2">0</span><span class="unit">.</span></div>
+                <div class="counter-label">Generation</div>
+            </div>
+            <div class="counter-item reveal reveal-delay-2">
+                <div class="counter-num"><span class="counter" data-target="5" data-decimal="true">0</span><span class="unit">.0</span></div>
+                <div class="counter-label">Sterne bei Google</div>
+            </div>
+            <div class="counter-item reveal reveal-delay-3">
+                <div class="counter-num"><span class="counter" data-target="52">0</span><span class="unit">+</span></div>
+                <div class="counter-label">Jahre im Fachverband</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ======= PROJECTS ======= -->
+<section class="section" id="projekte">
+    <div class="section-narrow">
+        <div class="section-header reveal">
+            <span class="label">Unsere Arbeit</span>
+            <h2>Projekte die für sich sprechen.</h2>
+            <p>Jedes Grundstück ist anders. Jedes Projekt ist individuell. Hier ein Einblick in unsere tägliche Arbeit.</p>
+        </div>
+        <div class="project-grid">
+            <div class="project-card reveal">
+                <img src="https://www.galabau-weirauch.de/rw_common/plugins/stacks/cmsgo/data/img/page15_vyxjp_poolbau-02.jpg" alt="Poolbau Weirauch" loading="lazy">
+                <div class="project-overlay"><h4>Wohlfühl-Oase mit Pool</h4><span>Poolbau · Außenanlage · Rollrasen</span></div>
+            </div>
+            <div class="project-card reveal reveal-delay-1">
+                <img src="https://www.galabau-weirauch.de/rw_common/plugins/stacks/cmsgo/data/img/page15_9gsv1_efh-05.jpg" alt="Außenanlagen Weirauch" loading="lazy">
+                <div class="project-overlay"><h4>Außenanlagen wie gemalt</h4><span>Pflaster · Bepflanzung · Mauern</span></div>
+            </div>
+            <div class="project-card reveal reveal-delay-2">
+                <img src="https://www.galabau-weirauch.de/garten/gartenbau/index_files/slide_image-4438.jpg" alt="Gartengestaltung Weirauch" loading="lazy">
+                <div class="project-overlay"><h4>Traumgarten Baesweiler</h4><span>Design · Pflanzung · Pflege</span></div>
+            </div>
+            <div class="project-card reveal">
+                <img src="https://www.galabau-weirauch.de/garten/gartenbau/index_files/slide_image-4994.jpg" alt="Natursteinarbeiten" loading="lazy">
+                <div class="project-overlay"><h4>Naturstein-Terrasse</h4><span>Naturstein · Terrasse · Stufen</span></div>
+            </div>
+            <div class="project-card reveal reveal-delay-1">
+                <img src="https://www.galabau-weirauch.de/garten/gartenbau/index_files/slide_image-4995.jpg" alt="Moderne Gartengestaltung" loading="lazy">
+                <div class="project-overlay"><h4>Moderner Familiengarten</h4><span>Rasen · Bepflanzung · Wege</span></div>
+            </div>
+            <div class="project-card reveal reveal-delay-2">
+                <img src="https://www.galabau-weirauch.de/garten/gartenbau/index_files/slide_image-4993.jpg" alt="Gartenpflege Weirauch" loading="lazy">
+                <div class="project-overlay"><h4>Grüne Ruhezone</h4><span>Pflanzung · Rasen · Atmosphäre</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ======= REVIEWS ======= -->
+<section class="section reviews-section">
+    <div class="section-narrow">
+        <div class="section-header reveal">
+            <span class="label">Kundenstimmen</span>
+            <h2>Was unsere Kunden sagen.</h2>
+        </div>
+        <div class="review-big reveal" id="reviewContainer">
+            <div class="review-stars">★★★★★</div>
+            <div class="review-quote" id="reviewText">Herr Weirauch und sein Team haben innerhalb weniger Tage aus einem tristen Trampelpfad eine waschechte Einfahrt hingezaubert. Kann diesen kompetenten und sympathischen GaLa-Bauer nur weiterempfehlen.</div>
+            <div class="review-author" id="reviewAuthor">— Google Bewertung</div>
+            <div class="review-source">Verifizierte Bewertung</div>
+            <div class="review-nav">
+                <button class="review-dot active" onclick="showReview(0)"></button>
+                <button class="review-dot" onclick="showReview(1)"></button>
+                <button class="review-dot" onclick="showReview(2)"></button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ======= ABOUT ======= -->
+<section class="section" id="ueber-uns" style="background:var(--bg-warm)">
+    <div class="section-narrow">
+        <div class="section-header reveal">
+            <span class="label">Über uns</span>
+            <h2>Gärtnerblut seit drei Generationen.</h2>
+            <p>Was 1968 als Baumschule begann, ist heute ein moderner GaLaBau-Meisterbetrieb mit breitem Leistungsspektrum. Der grüne Daumen ist geblieben.</p>
+        </div>
+        <div class="equip-wrap">
+            <div class="reveal">
+                <h3 style="margin-bottom:16px;">Die Geschichte</h3>
+                <p style="margin-bottom:16px;">Galabau Weirauch wurde in den 60er-Jahren als Baumschule gegründet. Seit 1988 führt die zweite Generation den Betrieb — mit der gleichen Leidenschaft, aber einem deutlich breiteren Leistungsspektrum.</p>
+                <p style="margin-bottom:16px;">Seit 1973 sind wir geprüfter Fachbetrieb im Verband Garten- und Landschaftsbau NRW. Diese Fachkunde-Prüfung bestehen wir jedes Jahr aufs Neue — seit über 50 Jahren.</p>
+                <p>Als Mitglied im Expertennetzwerk Heinsberg arbeiten wir eng mit regionalen Architekten und Baugesellschaften zusammen. Das hält uns auf dem neuesten Stand — und bringt dir die beste Lösung für dein Projekt.</p>
+            </div>
+            <div class="reveal reveal-delay-2">
+                <h3 style="margin-bottom:16px;">Unser Maschinenpark</h3>
+                <p style="margin-bottom:20px;">Für jede Aufgabe das richtige Gerät. Von der Feinarbeit bis zum Schwertransport.</p>
+                <div class="equip-list">
+                    <div class="equip-item"><i data-lucide="check"></i> Minibagger 2t – 5t</div>
+                    <div class="equip-item"><i data-lucide="check"></i> Mobilbagger 0,8t</div>
+                    <div class="equip-item"><i data-lucide="check"></i> Radlader 4t – 6t</div>
+                    <div class="equip-item"><i data-lucide="check"></i> Laderaupe 60 PS</div>
+                    <div class="equip-item"><i data-lucide="check"></i> LKW bis 18t</div>
+                    <div class="equip-item"><i data-lucide="check"></i> Tieflader & Anhänger</div>
+                    <div class="equip-item"><i data-lucide="check"></i> Dieselkompressor</div>
+                    <div class="equip-item"><i data-lucide="check"></i> Diverse Kleinmaschinen</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ======= PROCESS ======= -->
+<section class="section" id="ablauf">
+    <div class="section-narrow">
+        <div class="section-header reveal">
+            <span class="label">So läuft's ab</span>
+            <h2>In vier Schritten zu deinem Traumgarten.</h2>
+        </div>
+        <div class="process-grid">
+            <div class="process-step reveal">
+                <div class="process-num">1</div>
+                <h4>Erstgespräch</h4>
+                <p>Wir kommen zu dir, schauen uns dein Grundstück an und hören zu. Kostenlos und unverbindlich.</p>
+            </div>
+            <div class="process-step reveal reveal-delay-1">
+                <div class="process-num">2</div>
+                <h4>Konzept & Angebot</h4>
+                <p>Auf Basis der Begehung erstellen wir ein individuelles Konzept mit transparentem Festpreis.</p>
+            </div>
+            <div class="process-step reveal reveal-delay-2">
+                <div class="process-num">3</div>
+                <h4>Umsetzung</h4>
+                <p>Unser eingespieltes Team setzt um — sauber, pünktlich und ohne Überraschungen bei den Kosten.</p>
+            </div>
+            <div class="process-step reveal reveal-delay-3">
+                <div class="process-num">4</div>
+                <h4>Pflege & Betreuung</h4>
+                <p>Nach dem Projekt bleiben wir dran. Pflege, Nachbesserung, Weiterentwicklung — so lange du möchtest.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ======= CTA BAND ======= -->
+<div class="atmosphere" style="background:var(--accent);">
+    <blockquote class="reveal" style="font-style:normal;font-weight:600;">
+        Dein nächstes Projekt beginnt mit einem Gespräch.<br>
+        <a href="#kontakt" class="btn" style="margin-top:24px;background:#fff;color:var(--accent);padding:14px 32px;display:inline-flex;">Jetzt Beratung anfragen</a>
+    </blockquote>
+</div>
+
+<!-- ======= CONTACT ======= -->
+<section class="section contact-section" id="kontakt">
+    <div class="section-narrow">
+        <div class="contact-grid">
+            <div class="contact-info reveal">
+                <span class="label">Letzte Seite</span>
+                <h2>Hier endet die Website. Hier beginnt dein Garten.</h2>
+                <p>Erzähl uns von deinem Projekt. Egal ob Neugestaltung, Umgestaltung oder Pflege — wir hören zu und beraten ehrlich. Kostenlos.</p>
+
+                <div class="contact-detail">
+                    <div class="cd-icon"><i data-lucide="phone"></i></div>
+                    <div class="cd-text"><strong>02401 5015</strong>Mo – Fr, 7:30 – 17:00 Uhr</div>
+                </div>
+                <div class="contact-detail">
+                    <div class="cd-icon"><i data-lucide="mail"></i></div>
+                    <div class="cd-text"><strong>info@galabau-weirauch.de</strong>Antwort innerhalb von 24h</div>
+                </div>
+                <div class="contact-detail">
+                    <div class="cd-icon"><i data-lucide="map-pin"></i></div>
+                    <div class="cd-text"><strong>Keufengasse 13</strong>52499 Baesweiler</div>
+                </div>
+
+                <div class="contact-trust">
+                    <div class="ct-item"><i data-lucide="check-circle"></i> Kostenlose Beratung</div>
+                    <div class="ct-item"><i data-lucide="check-circle"></i> Antwort in 24h</div>
+                    <div class="ct-item"><i data-lucide="check-circle"></i> Kein Verkaufsdruck</div>
+                </div>
+            </div>
+
+            <div class="reveal reveal-delay-2">
+                <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">
+                    <input type="hidden" name="subject" value="Neue Anfrage von galabau-weirauch.de">
+                    <input type="hidden" name="from_name" value="Website Kontaktformular">
+                    <input type="checkbox" name="botcheck" style="display:none">
+
+                    <div class="form-row">
+                        <div class="form-group"><label>Vorname</label><input type="text" name="vorname" required placeholder="Max"></div>
+                        <div class="form-group"><label>Nachname</label><input type="text" name="nachname" required placeholder="Mustermann"></div>
+                    </div>
+                    <div class="form-group"><label>E-Mail</label><input type="email" name="email" required placeholder="max@beispiel.de"></div>
+                    <div class="form-group">
+                        <label>Was können wir für dich tun?</label>
+                        <select name="thema" required>
+                            <option value="" disabled selected>Bitte wählen</option>
+                            <option>Gartengestaltung / Neuanlage</option>
+                            <option>Außenanlagen / Pflasterarbeiten</option>
+                            <option>Pool- oder Teichbau</option>
+                            <option>Gartenpflege</option>
+                            <option>Erdarbeiten</option>
+                            <option>Baumfällung</option>
+                            <option>Sonstiges</option>
+                        </select>
+                    </div>
+                    <div class="form-group"><label>Nachricht (optional)</label><textarea name="nachricht" placeholder="Erzähl uns kurz von deinem Projekt..."></textarea></div>
+                    <button type="submit" class="form-submit">Erstgespräch anfragen</button>
+                </form>
+                <div class="form-success" id="formSuccess">
+                    <div style="font-size:48px;margin-bottom:16px;">✓</div>
+                    <h3>Nachricht gesendet!</h3>
+                    <p>Wir melden uns innerhalb von 24 Stunden bei dir. Versprochen.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ======= FOOTER ======= -->
+<footer class="footer">
+    <div class="footer-inner">
+        <div class="footer-logo">
+            <img src="https://www.galabau-weirauch.de/filemanager/img/logo-weirauch.svg" alt="GaLaBau Weirauch Logo">
+        </div>
+        <div class="footer-badges">
+            <img src="https://www.galabau-weirauch.de/filemanager/img/logos/logo-galabau.svg" alt="Fachbetrieb GaLaBau NRW">
+        </div>
+        <div class="footer-links">
+            <a href="#" onclick="openModal('impressum');return false;">Impressum</a>
+            <a href="#" onclick="openModal('datenschutz');return false;">Datenschutz</a>
+        </div>
+        <div class="footer-copy">
+            <p>© 2026 Thomas Weirauch Garten- & Landschaftsbau GmbH & Co. KG · Meisterbetrieb · Baesweiler</p>
+        </div>
+    </div>
+</footer>
+
+<!-- ======= IMPRESSUM MODAL ======= -->
+<div class="modal-overlay" id="modal-impressum">
+    <div class="modal-box">
+        <button class="modal-close" onclick="closeModal('impressum')">✕</button>
+        <h2>Impressum</h2>
+        <h3>Angaben gemäß § 5 TMG</h3>
+        <p>Thomas Weirauch Garten- und Landschaftsbau GmbH & Co. KG<br>Keufengasse 13<br>52499 Baesweiler</p>
+        <p>Handelsregister: HRA 9263<br>Registergericht: Amtsgericht Aachen</p>
+        <p>Vertreten durch die persönlich haftende Gesellschafterin:<br>Thomas Weirauch Garten- und Landschaftsbau | Baesweiler<br>Geschäftsführer: Thomas Weirauch</p>
+        <h3>Kontakt</h3>
+        <p>Telefon: 02401 5015<br>Telefax: 02401 51016<br>E-Mail: info@galabau-weirauch.de</p>
+        <h3>Umsatzsteuer-ID</h3>
+        <p>Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz: DE327401142</p>
+        <h3>EU-Streitschlichtung</h3>
+        <p>Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit: <a href="https://ec.europa.eu/consumers/odr" target="_blank">https://ec.europa.eu/consumers/odr</a></p>
+        <h3>Haftung für Inhalte</h3>
+        <p>Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen.</p>
+        <h3>Haftung für Links</h3>
+        <p>Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter verantwortlich.</p>
+    </div>
+</div>
+
+<!-- ======= DATENSCHUTZ MODAL ======= -->
+<div class="modal-overlay" id="modal-datenschutz">
+    <div class="modal-box">
+        <button class="modal-close" onclick="closeModal('datenschutz')">✕</button>
+        <h2>Datenschutzerklärung</h2>
+        <h3>1. Verantwortlicher</h3>
+        <p>Thomas Weirauch Garten- und Landschaftsbau GmbH & Co. KG<br>Keufengasse 13, 52499 Baesweiler<br>E-Mail: info@galabau-weirauch.de<br>Telefon: 02401 5015</p>
+        <h3>2. Hosting</h3>
+        <p>Diese Website wird auf Servern eines externen Dienstleisters gehostet. Die Serverstandorte befinden sich in Deutschland. Beim Besuch der Website werden automatisch Informationen in Server-Logfiles gespeichert (IP-Adresse, Browsertyp, Zeitpunkt des Zugriffs).</p>
+        <h3>3. SSL-Verschlüsselung</h3>
+        <p>Diese Seite nutzt aus Sicherheitsgründen eine SSL-Verschlüsselung. Eine verschlüsselte Verbindung erkennen Sie an dem Schloss-Symbol in Ihrer Browserzeile.</p>
+        <h3>4. Kontaktformular</h3>
+        <p>Wenn Sie uns per Kontaktformular Anfragen zukommen lassen, werden Ihre Angaben zur Bearbeitung der Anfrage bei uns gespeichert. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter. Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO. Die Formulardaten werden über den Dienst Web3Forms übermittelt.</p>
+        <h3>5. Google Fonts</h3>
+        <p>Diese Seite nutzt Google Fonts. Beim Aufruf einer Seite lädt Ihr Browser die benötigten Schriftarten in Ihren Browsercache. Zu diesem Zweck muss der von Ihnen verwendete Browser Verbindung zu den Servern von Google aufnehmen.</p>
+        <h3>6. Ihre Rechte</h3>
+        <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung Ihrer personenbezogenen Daten. Kontaktieren Sie uns hierzu unter den oben genannten Kontaktdaten.</p>
+    </div>
+</div>
+
+<!-- ======= SCRIPTS ======= -->
+<script>
+// Lucide Icons
+lucide.createIcons();
+
+// Scroll Progress
+window.addEventListener('scroll', () => {
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    const s = window.scrollY;
+    document.getElementById('scrollProgress').style.width = (s / h * 100) + '%';
+});
+
+// Nav Scroll
+window.addEventListener('scroll', () => {
+    document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// Scroll Reveal
+const revealEls = document.querySelectorAll('.reveal');
+const revealObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealObs.unobserve(e.target); } });
+}, { threshold: 0.08 });
+revealEls.forEach(el => revealObs.observe(el));
+
+// Hero Word Reveal
+document.addEventListener('DOMContentLoaded', () => {
+    const words = document.querySelectorAll('.word-reveal span');
+    words.forEach((w, i) => {
+        w.style.opacity = '0';
+        w.style.transform = 'translateY(16px) rotateX(-12deg)';
+        w.style.filter = 'blur(4px)';
+        w.style.transition = `opacity .5s ease ${i * 0.1}s, transform .5s ease ${i * 0.1}s, filter .5s ease ${i * 0.1}s`;
+        setTimeout(() => {
+            w.style.opacity = '1';
+            w.style.transform = 'translateY(0) rotateX(0)';
+            w.style.filter = 'blur(0)';
+        }, 300);
+    });
+});
+
+// Service Tabs — SIGNATURE FEATURE
+function switchTab(id, btn) {
+    document.querySelectorAll('.service-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.service-tab').forEach(t => t.classList.remove('active'));
+    document.getElementById('panel-' + id).classList.add('active');
+    btn.classList.add('active');
+    // Re-trigger reveal for new cards
+    document.querySelectorAll('#panel-' + id + ' .service-card').forEach(c => {
+        c.classList.remove('visible');
+        setTimeout(() => c.classList.add('visible'), 50);
+    });
+}
+
+// Animated Counters
+const counterEls = document.querySelectorAll('.counter');
+const counterObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+        if (e.isIntersecting) {
+            const target = +e.target.dataset.target;
+            const duration = 1400;
+            const start = performance.now();
+            const animate = (now) => {
+                const elapsed = now - start;
+                const progress = Math.min(elapsed / duration, 1);
+                const eased = 1 - Math.pow(1 - progress, 3);
+                e.target.textContent = Math.round(target * eased);
+                if (progress < 1) requestAnimationFrame(animate);
+            };
+            requestAnimationFrame(animate);
+            counterObs.unobserve(e.target);
+        }
+    });
+}, { threshold: 0.5 });
+counterEls.forEach(el => counterObs.observe(el));
+
+// Reviews
+const reviews = [
+    { text: 'Herr Weirauch und sein Team haben innerhalb weniger Tage aus einem tristen Trampelpfad eine waschechte Einfahrt hingezaubert. Kann diesen kompetenten und sympathischen GaLa-Bauer nur weiterempfehlen.', author: '— Google Bewertung' },
+    { text: 'Alle besprochenen Arbeiten wurden schnell, ordentlich und sauber durchgeführt. Nachdem alle Arbeiten erledigt waren, hat man dem Rasen nicht angesehen, dass schwere Maschinen eingesetzt wurden.', author: '— Google Bewertung' },
+    { text: 'Super Beratung und kompetente, gute Mitarbeiter mit einer immer wieder sauberen Arbeit! Ich kann den Galabau nur weiterempfehlen! Macht weiter so!', author: '— Daniel J., Facebook' }
+];
+let currentReview = 0;
+function showReview(idx) {
+    currentReview = idx;
+    const cont = document.getElementById('reviewContainer');
+    const text = document.getElementById('reviewText');
+    const author = document.getElementById('reviewAuthor');
+    text.style.opacity = '0';
+    text.style.transform = 'translateY(8px)';
+    setTimeout(() => {
+        text.textContent = reviews[idx].text;
+        author.textContent = reviews[idx].author;
+        text.style.opacity = '1';
+        text.style.transform = 'translateY(0)';
+    }, 250);
+    document.querySelectorAll('.review-dot').forEach((d, i) => d.classList.toggle('active', i === idx));
+}
+document.getElementById('reviewText').style.transition = 'opacity .3s, transform .3s';
+setInterval(() => { showReview((currentReview + 1) % reviews.length); }, 6000);
+
+// Mobile Nav
+function toggleMobileNav() {
+    document.getElementById('mobileNav').classList.toggle('open');
+}
+
+// Modals
+function openModal(id) { document.getElementById('modal-' + id).classList.add('open'); document.body.style.overflow = 'hidden'; }
+function closeModal(id) { document.getElementById('modal-' + id).classList.remove('open'); document.body.style.overflow = ''; }
+document.querySelectorAll('.modal-overlay').forEach(m => {
+    m.addEventListener('click', e => { if (e.target === m) { m.classList.remove('open'); document.body.style.overflow = ''; } });
+});
+
+// Form Submit
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const form = this;
+    const data = new FormData(form);
+    fetch(form.action, { method: 'POST', body: data }).then(r => {
+        if (r.ok) {
+            form.style.display = 'none';
+            document.getElementById('formSuccess').classList.add('show');
+        }
+    }).catch(() => { alert('Etwas ist schiefgelaufen. Bitte ruf uns direkt an: 02401 5015'); });
+});
+
+// Scroll Restoration
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+window.scrollTo(0, 0);
+</script>
+
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "LandscapingBusiness",
+    "name": "Thomas Weirauch Garten- und Landschaftsbau GmbH & Co. KG",
+    "alternateName": "GaLaBau Weirauch",
+    "url": "https://www.galabau-weirauch.de",
+    "telephone": "+4924015015",
+    "email": "info@galabau-weirauch.de",
+    "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Keufengasse 13",
+        "addressLocality": "Baesweiler",
+        "postalCode": "52499",
+        "addressCountry": "DE"
+    },
+    "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 50.9118,
+        "longitude": 6.1865
+    },
+    "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "20",
+        "bestRating": "5"
+    },
+    "foundingDate": "1968",
+    "areaServed": {
+        "@type": "GeoCircle",
+        "geoMidpoint": { "@type": "GeoCoordinates", "latitude": 50.9118, "longitude": 6.1865 },
+        "geoRadius": "30000"
+    },
+    "priceRange": "$$"
+}
+</script>
+
+</body>
+</html>
